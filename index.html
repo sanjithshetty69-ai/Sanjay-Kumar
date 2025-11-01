@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Mighty English Club</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=MedievalSharp&family=Poppins:wght@400;600&family=Uncial+Antiqua&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'parchment-beige': '#F3EAD8',
+            'royal-maroon': '#7B2C27',
+            'lavender-mist': '#B79CED',
+            'neon-cyan': '#7FFFD4',
+            'charcoal-ink': '#1C1B1B',
+            'gold-dust': '#FFD700',
+          },
+          fontFamily: {
+            sans: ['Poppins', 'sans-serif'],
+            uncial: ['Uncial Antiqua', 'cursive'],
+            medieval: ['MedievalSharp', 'cursive'],
+            dancing: ['Dancing Script', 'cursive'],
+          },
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      overscroll-behavior: none;
+    }
+    .bubble-user {
+      @apply bg-white text-charcoal-ink border-2 border-gold-dust rounded-lg;
+    }
+    .bubble-aelfric {
+      @apply bg-[#eaddc7] text-[#5c4033] rounded-md shadow-inner;
+      background-image: url('data:image/svg+xml;utf8,<svg width="100" height="100" opacity="0.05" xmlns="http://www.w3.org/2000/svg"><path d="M 10 10 C 20 20, 40 20, 50 10 S 70 0, 90 10" stroke="black" fill="transparent"/></svg>');
+    }
+    .bubble-chauceria {
+      @apply bg-purple-100 text-purple-900 rounded-xl;
+    }
+    .bubble-willow {
+      @apply text-white rounded-xl bg-gradient-to-tr from-purple-500 via-blue-500 to-pink-500;
+      box-shadow: 0 0 5px rgba(127, 255, 212, 0.5);
+    }
+
+    .bg-chat-aelfric {
+      background-color: #F3EAD8;
+      background-image: 
+        radial-gradient(circle at 80% 20%, rgba(255, 223, 186, 0.4) 0%, transparent 40%),
+        url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADIAAAAyCAMAAAAp4XiDAAAAUVBMVEWFhYWDg4N3d3dtbW17e3t1dXVpaWl9fX1ZWVkICAgJCQkLCwsGBgaCgoIICAgFBQUDAwN8fHxtbW1CQkJeXl5sbGxMTEybm5uAAAACHReqAAAAAXRSTlMAQObYZgAAAAlwSFlzAAAOxAAADsQBlSsOGwAAAVlpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IlhNUCBDb3JlIDYuMC4wIj4KICAgPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4KICAgICAgPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiI+CiAgICAgICAgIDx4bXA6Q3JlYXRvclRvb2w+QWRvYmUgRmlyZXdvcmtzIENTNjwveG1wOkNyZWF0b3JUb29sPgogICAgICA8L3JkZjpEZXNjcmlwdGlvbj4KICAgPC9yZGY6UkRGPgo8L3g6eG1wbWV0YT4KBO2WIQAAAZxJREFUeNqs1duWokAQBuBIG99JGu2iCKKi7iIoK///aKeZlO3sLDtDcnzY4Y3h/Wk22VBwIMLAdGNu7aXkZgId7gzkFoZApB2Aebc2kPEx0+p/mW3P6lJ0f+w+t/20M8BNzguQj8k98DR+368Z/2sBvGEV+J27z5t/2oA3i5Fv8X7v9t/2sA3C6k3+m/9/G+/aQG80EqM3yv/d/172sA3GqkV+j/13/s/aQG8MVAv8T/13/U/aQG8s0Bv8T/13/k/aQG8c0Bv8T/13/U/aQG8M0Av8T/1n/U/aQG8c0Av8T/13/k/aQG8M0Av8T/1n/U/aQG8c0Av8T/13/k/aQG8M0Av8T/1n/U/aQG8c0Av8T/13/k/aQG8M0Av8T/1n/U/aQG8c0Av8T/13/k/aQG8M0Av8T/1n/U/aQG8c0Av8T/13/k/aQG8M0Av8T/1n/U/aQG8c0Av8T/13/k/aQG8s0Bv8T/13/U/aQG8MVAv8T/13/s/aQG80EqM3yv/d/172sA3C6k3+m/9/G+/aQG8i5Fv8X7v9t/2sA3jCK/E7d582/7QAHMAl8k98DR+368Z/2sBIjBupJ+zE3rKa3AzhxA8nN/AF4i3Yh9vA+wAAAAAElFTkSuQmCC');
+    }
+    .bg-chat-chauceria {
+      background-image: linear-gradient(to bottom right, #e9d5ff, #f3ead8);
+    }
+    .bg-chat-willow {
+      background-image: 
+        linear-gradient(135deg, rgba(28, 27, 27, 0.95) 0%, rgba(56, 18, 59, 0.95) 100%),
+        url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%239C92AC' fill-opacity='0.1'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    }
+  </style>
+  <script type="importmap">
+  {
+    "imports": {
+      "react": "https://aistudiocdn.com/react@^19.2.0",
+      "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+      "react/": "https://aistudiocdn.com/react@^19.2.0/",
+      "@google/genai": "https://aistudiocdn.com/@google/genai@^1.28.0"
+    }
+  }
+  </script>
+</head>
+<body>
+  <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
